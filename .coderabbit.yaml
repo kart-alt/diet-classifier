@@ -1,0 +1,57 @@
+# CodeRabbit configuration for NutriVision AI (kart-alt/diet-classifier)
+language: "en-US"
+early_access: false
+
+reviews:
+  profile: "assertive"
+  request_changes_workflow: true
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+
+  path_filters:
+    - "!**/*.ipynb"
+    - "!**/*.h5"
+    - "!**/*.pt"
+    - "!**/*.onnx"
+    - "!**/*.tflite"
+    - "!nutrients_classifier/models/**"
+    - "!nutrients_classifier/data/indian_food_dataset/**"
+    - "!nutrients_classifier/data/raw/additional_foods/**"
+    - "!nutrients_classifier/outputs/**"
+    - "!nutrients_classifier/nutrivision.db"
+
+  path_instructions:
+    - path: "nutrients_classifier/api.py"
+      instructions: |
+        Apply strictest review. Check for:
+        1. Security: no hardcoded secrets, proper auth/token validation, user_id isolation (no IDOR), upload size/type/dimension validation, no SQL injection or prompt injection.
+        2. API contracts: any response or request schema change must use Pydantic models and match frontend + tests.
+        3. Image processing performance: avoid redundant model passes or memory leaks.
+        4. Correctness of nutrition math, unit conversions (g vs mg vs ml), and confidence calibration/thresholds (must come from central config).
+        5. Test coverage for every new or modified endpoint.
+    - path: "nutrients_classifier/src/**"
+      instructions: |
+        Apply strictest review. Check for:
+        1. Nutrition math accuracy, cooked/raw and g/ml/mg unit conversions, and zero fabricated values.
+        2. Single shared inference path (no divergence between API and CLI/UI helpers).
+        3. Type hints, structured logging (no print statements), and explicit error handling (no silent except blocks).
+        4. Performance of image preprocessing and model inference.
+        5. Unit test coverage for all metric, calibration, and nutrition functions.
+    - path: "nutrients_classifier/frontend/**"
+      instructions: |
+        Check for:
+        1. Accessibility (keyboard navigation, ARIA labels, color contrast, tap targets).
+        2. Clear loading, error, empty, and uncertain/unknown food selection states.
+        3. Unit and API payload alignment with backend Pydantic schemas (e.g., macros, sodium mg, carb/carbs).
+        4. Functional components only, one component per file, no duplicated API_URL constants.
+    - path: "scripts/**"
+      instructions: |
+        Verify deterministic evaluation/data-validation logic, strict non-zero exit codes on regression or invalid data, and accompanying unit tests.
+
+chat:
+  auto_reply: true

@@ -32,3 +32,6 @@ nutrients_classifier/frontend/dist/
 
 # MacOS
 .DS_Store
+.cache/
+.pytest_cache/
+.ruff_cache/

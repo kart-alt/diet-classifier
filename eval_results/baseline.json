@@ -1,0 +1,1076 @@
+{
+  "total_images": 168,
+  "food_images": 153,
+  "non_food_images": 15,
+  "top1_accuracy": 3.92,
+  "top3_accuracy": 3.92,
+  "mean_detection_recall": 4.58,
+  "non_food_false_positives": 15,
+  "avg_calories_error_pct": null,
+  "calories_eval_count": 0,
+  "median_latency_ms": 2172.75,
+  "per_dish_confusion": {
+    "apple pie": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "double ka meetha": 1
+      }
+    },
+    "baby back ribs": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "kakinada khaja": 1
+      }
+    },
+    "baklava": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "sandwich": 1
+      }
+    },
+    "beef carpaccio": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "lassi": 1
+      }
+    },
+    "beef tartare": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "bandar laddu": 1
+      }
+    },
+    "beet salad": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chak hao kheer": 1
+      }
+    },
+    "beignets": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pootharekulu": 1
+      }
+    },
+    "bibimbap": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "dal makhani": 1
+      }
+    },
+    "bread pudding": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pootharekulu": 1
+      }
+    },
+    "breakfast burrito": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pootharekulu": 1
+      }
+    },
+    "bruschetta": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pizza": 1
+      }
+    },
+    "burger": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "sandwich": 2
+      }
+    },
+    "butter naan": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "broccoli": 1,
+        "pizza": 1
+      }
+    },
+    "caesar salad": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "navrattan korma": 1
+      }
+    },
+    "cannoli": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "caprese salad": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chak hao kheer": 1
+      }
+    },
+    "carrot cake": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cake": 1
+      }
+    },
+    "ceviche": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chak hao kheer": 1
+      }
+    },
+    "chai": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 2
+      }
+    },
+    "chapati": {
+      "total": 2,
+      "top1_hits": 1,
+      "top3_hits": 1,
+      "top_predicted_as": {
+        "chapati": 1,
+        "sandwich": 1
+      }
+    },
+    "cheese plate": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "sandwich": 1
+      }
+    },
+    "cheesecake": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cake": 1
+      }
+    },
+    "chicken curry": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "doodhpak": 1
+      }
+    },
+    "chicken quesadilla": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "doodhpak": 1
+      }
+    },
+    "chicken wings": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "adhirasam": 1
+      }
+    },
+    "chips": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "qubani ka meetha": 1,
+        "shrikhand": 1
+      }
+    },
+    "chocolate cake": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cake": 1
+      }
+    },
+    "chocolate mousse": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "chole bhature": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "broccoli": 1,
+        "carrot": 1
+      }
+    },
+    "churros": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "clam chowder": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "club sandwich": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "broccoli": 1
+      }
+    },
+    "coffee": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 2
+      }
+    },
+    "cola": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cake": 1,
+        "orange": 1
+      }
+    },
+    "crab cakes": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pizza": 1
+      }
+    },
+    "creme brulee": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "wine glass": 1
+      }
+    },
+    "croque madame": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "cup cakes": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cake": 1
+      }
+    },
+    "dal makhani": {
+      "total": 2,
+      "top1_hits": 1,
+      "top3_hits": 1,
+      "top_predicted_as": {
+        "misti doi": 1,
+        "dal makhani": 1
+      }
+    },
+    "deviled eggs": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "ras malai": 1
+      }
+    },
+    "dhokla": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "sandwich": 1,
+        "kofta": 1
+      }
+    },
+    "donut": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "doodhpak": 1,
+        "dharwad pedha": 1
+      }
+    },
+    "donuts": {
+      "total": 1,
+      "top1_hits": 1,
+      "top3_hits": 1,
+      "top_predicted_as": {
+        "donuts": 1
+      }
+    },
+    "dumplings": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "banana": 1
+      }
+    },
+    "edamame": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cham cham": 1
+      }
+    },
+    "eggs benedict": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "escargots": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "falafel": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cake": 1
+      }
+    },
+    "filet mignon": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "aloo shimla mirch": 1
+      }
+    },
+    "fish and chips": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chak hao kheer": 1
+      }
+    },
+    "foie gras": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "qubani ka meetha": 1
+      }
+    },
+    "french fries": {
+      "total": 3,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "kajjikaya": 1,
+        "mysore pak": 1,
+        "broccoli": 1
+      }
+    },
+    "french onion soup": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "doodhpak": 1
+      }
+    },
+    "french toast": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cake": 1
+      }
+    },
+    "fried calamari": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "broccoli": 1
+      }
+    },
+    "fried rice": {
+      "total": 3,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "carrot": 1,
+        "chikki": 1,
+        "dal tadka": 1
+      }
+    },
+    "frozen yogurt": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chicken razala": 1
+      }
+    },
+    "garlic bread": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chak hao kheer": 1
+      }
+    },
+    "gnocchi": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "maach jhol": 1
+      }
+    },
+    "greek salad": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "aloo shimla mirch": 1
+      }
+    },
+    "grilled cheese sandwich": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "sandwich": 1
+      }
+    },
+    "grilled salmon": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pizza": 1
+      }
+    },
+    "guacamole": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chicken razala": 1
+      }
+    },
+    "gyoza": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "naan": 1
+      }
+    },
+    "hamburger": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "sandwich": 1
+      }
+    },
+    "hot and sour soup": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "hot dog": {
+      "total": 1,
+      "top1_hits": 1,
+      "top3_hits": 1,
+      "top_predicted_as": {
+        "hot dog": 1
+      }
+    },
+    "huevos rancheros": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pizza": 1
+      }
+    },
+    "hummus": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "rabri": 1
+      }
+    },
+    "ice cream": {
+      "total": 3,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "qubani ka meetha": 1,
+        "misti doi": 1,
+        "coca cola": 1
+      }
+    },
+    "idli": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chapati": 1,
+        "kadhi pakoda": 1
+      }
+    },
+    "jalebi": {
+      "total": 2,
+      "top1_hits": 1,
+      "top3_hits": 1,
+      "top_predicted_as": {
+        "broccoli": 1,
+        "jalebi": 1
+      }
+    },
+    "kaathi rolls": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pizza": 1,
+        "chapati": 1
+      }
+    },
+    "kadai paneer": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "qubani ka meetha": 1,
+        "pizza": 1
+      }
+    },
+    "kulfi": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "orange": 1,
+        "coca cola": 1
+      }
+    },
+    "lasagna": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pithe": 1
+      }
+    },
+    "lobster bisque": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "lyangcha": 1
+      }
+    },
+    "lobster roll sandwich": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "sandwich": 1
+      }
+    },
+    "macaroni and cheese": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "qubani ka meetha": 1
+      }
+    },
+    "macarons": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "donuts": 1
+      }
+    },
+    "masala dosa": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "sandwich": 1,
+        "adhirasam": 1
+      }
+    },
+    "milkshake": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 2
+      }
+    },
+    "miso soup": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chhena kheeri": 1
+      }
+    },
+    "momos": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "modak": 2
+      }
+    },
+    "mussels": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "carrot": 1
+      }
+    },
+    "nachos": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "mysore pak": 1
+      }
+    },
+    "omelette": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "onion rings": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "donuts": 1
+      }
+    },
+    "oysters": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "qubani ka meetha": 1
+      }
+    },
+    "paani puri": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "donuts": 1,
+        "coca cola": 1
+      }
+    },
+    "pad thai": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "jalebi": 1
+      }
+    },
+    "paella": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "pakode": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "daal puri": 1,
+        "chikki": 1
+      }
+    },
+    "pancakes": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "panna cotta": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cake": 1
+      }
+    },
+    "pav bhaji": {
+      "total": 2,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "bhatura": 1,
+        "chak hao kheer": 1
+      }
+    },
+    "peking duck": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "lyangcha": 1
+      }
+    },
+    "pho": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chak hao kheer": 1
+      }
+    },
+    "pizza": {
+      "total": 1,
+      "top1_hits": 1,
+      "top3_hits": 1,
+      "top_predicted_as": {
+        "pizza": 1
+      }
+    },
+    "pork chop": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pizza": 1
+      }
+    },
+    "poutine": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pizza": 1
+      }
+    },
+    "prime rib": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "pulled pork sandwich": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pootharekulu": 1
+      }
+    },
+    "ramen": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chicken razala": 1
+      }
+    },
+    "ravioli": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "qubani ka meetha": 1
+      }
+    },
+    "red velvet cake": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cake": 1
+      }
+    },
+    "risotto": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "coca cola": 1
+      }
+    },
+    "samosa": {
+      "total": 3,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "sandwich": 1,
+        "biryani": 1,
+        "kajjikaya": 1
+      }
+    },
+    "sashimi": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "carrot": 1
+      }
+    },
+    "scallops": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "misti doi": 1
+      }
+    },
+    "seaweed salad": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "lyangcha": 1
+      }
+    },
+    "shrimp and grits": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pizza": 1
+      }
+    },
+    "spaghetti bolognese": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "qubani ka meetha": 1
+      }
+    },
+    "spaghetti carbonara": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "jalebi": 1
+      }
+    },
+    "spring rolls": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chak hao kheer": 1
+      }
+    },
+    "steak": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "chapati": 1
+      }
+    },
+    "strawberry shortcake": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "cake": 1
+      }
+    },
+    "sushi": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pootharekulu": 1
+      }
+    },
+    "tacos": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "hot dog": 1
+      }
+    },
+    "takoyaki": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pizza": 1
+      }
+    },
+    "tiramisu": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "dal makhani": 1
+      }
+    },
+    "tuna tartare": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "wine glass": 1
+      }
+    },
+    "waffles": {
+      "total": 1,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "top_predicted_as": {
+        "pizza": 1
+      }
+    }
+  },
+  "subsets": {
+    "food101": {
+      "total_images": 101,
+      "food_images": 101,
+      "non_food_images": 0,
+      "top1_accuracy": 2.97,
+      "top3_accuracy": 2.97,
+      "mean_detection_recall": 2.97,
+      "non_food_false_positives": 0,
+      "avg_calories_error_pct": null,
+      "calories_eval_count": 0,
+      "median_latency_ms": 2174.52
+    },
+    "indian": {
+      "total_images": 36,
+      "food_images": 36,
+      "non_food_images": 0,
+      "top1_accuracy": 8.33,
+      "top3_accuracy": 8.33,
+      "mean_detection_recall": 11.11,
+      "non_food_false_positives": 0,
+      "avg_calories_error_pct": null,
+      "calories_eval_count": 0,
+      "median_latency_ms": 2181.4
+    },
+    "non_food": {
+      "total_images": 15,
+      "food_images": 0,
+      "non_food_images": 15,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_detection_recall": 0.0,
+      "non_food_false_positives": 15,
+      "avg_calories_error_pct": null,
+      "calories_eval_count": 0,
+      "median_latency_ms": 2125.73
+    },
+    "snacks": {
+      "total_images": 16,
+      "food_images": 16,
+      "non_food_images": 0,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "mean_detection_recall": 0.0,
+      "non_food_false_positives": 0,
+      "avg_calories_error_pct": null,
+      "calories_eval_count": 0,
+      "median_latency_ms": 2172.65
+    }
+  },
+  "timestamp_utc": "2026-12-11T08:59:05.893506+00:00",
+  "eval_dir": "D:\\projects\\Diet Classifier\\eval_data",
+  "notes": "Only the Indian model and YOLOv8n were running (food_classifier_custom.h5 corrupted on disk)."
+}
